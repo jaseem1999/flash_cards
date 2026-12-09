@@ -1,6 +1,6 @@
 # Task: Flashcards with Spaced Repetition (like Anki lite)
 
-**Stack:** React.js, Spring Boot, PostgreSQL  
+**Stack:** React.js, Spring Boot, MySQL
 **Objective:** Learn facts efficiently by reviewing cards at increasing intervals.
 
 ## Must-have
@@ -30,7 +30,7 @@ This assignment lets us see how you design, build and explain a complete full-st
 | --- | --- |
 | Frontend | React.js 18 or later (Vite or Create React App). Functional components and hooks. Any UI library is allowed (Material UI, Ant Design, Tailwind, etc.) |
 | Backend | Spring Boot 3.x with Java 17 or later. REST APIs. Maven or Gradle |
-| Database | PostgreSQL 14 or later. Schema created through Flyway or Liquibase migrations |
+| Database | MySQL 8.0.16 or later. Schema created through Flyway or Liquibase migrations |
 | Auth | JWT-based register and login with BCrypt password hashing (Spring Security) |
 | Testing | JUnit 5 with Mockito for the backend. Optional: React Testing Library |
 | Optional | Docker Compose to run the app and database, Swagger/OpenAPI documentation |
