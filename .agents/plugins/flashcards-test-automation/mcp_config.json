@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "flashcards-test-automation": {
+      "command": "C:\\Program Files\\Java\\jdk-26.0.2\\bin\\java.exe",
+      "args": [
+        "-jar",
+        "E:\\Harris\\testing-automation-mcp\\target\\testing-automation-mcp-1.0.0.jar"
+      ],
+      "env": {
+        "FLASHCARDS_PROJECT_ROOT": "E:\\Harris",
+        "BACKEND_BASE_URL": "http://localhost:8080",
+        "FRONTEND_BASE_URL": "http://localhost:5173"
+      }
+    }
+  }
+}

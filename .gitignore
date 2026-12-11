@@ -13,6 +13,7 @@ Thumbs.db
 # Backend (Maven / Java)
 backend/target/
 backend/.mvn/
+testing-automation-mcp/target/
 *.log
 
 # Frontend (Node / Vite)

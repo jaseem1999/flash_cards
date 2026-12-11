@@ -1,0 +1,53 @@
+{
+  "timestamp" : "2026-12-11T08:58:01.507084300Z",
+  "targetBaseUrl" : "http://localhost:8080",
+  "totalChecks" : 11,
+  "passedChecks" : 11,
+  "failedChecks" : 0,
+  "allPassed" : true,
+  "checks" : [ {
+    "name" : "1. Unauthenticated access returns 401 ApiErrorResponse",
+    "passed" : true,
+    "details" : "status=401"
+  }, {
+    "name" : "2. Seeded USER login (learner@flashcards.dev)",
+    "passed" : true,
+    "details" : "status=200"
+  }, {
+    "name" : "3. RBAC enforcement (USER=403, ADMIN=200 on /api/admin/overview)",
+    "passed" : true,
+    "details" : "userStatus=403, adminStatus=200"
+  }, {
+    "name" : "4. Register new user without leaking passwordHash",
+    "passed" : true,
+    "details" : "status=201, email=qa_5a20088a@example.com"
+  }, {
+    "name" : "5. Create deck (201) & duplicate name conflict (409)",
+    "passed" : true,
+    "details" : "deckId=4, dupStatus=409"
+  }, {
+    "name" : "6. Invalid card returns 400 with fieldErrors.frontText",
+    "passed" : true,
+    "details" : "status=400"
+  }, {
+    "name" : "7. Multipart CSV import reports 2 imported, 1 skipped",
+    "passed" : true,
+    "details" : "body={\"deckId\":4,\"importedCount\":2,\"skippedCount\":1,\"errors\":[{\"lineNumber\":4,\"message\":\"Expected at least 2 columns (front, back)\"}]}"
+  }, {
+    "name" : "8. Study queue + EASY review advances Box 1 -> Box 3 (7d)",
+    "passed" : true,
+    "details" : "cardId=10, review={\"cardId\":10,\"deckId\":4,\"rating\":\"EASY\",\"previousBox\":1,\"newBox\":3,\"intervalDays\":7,\"nextReviewDate\":\"2026-12-18\",\"remainingDueToday\":1}"
+  }, {
+    "name" : "9. Stats aggregation reflects review, accuracy=100%, streak>=1",
+    "passed" : true,
+    "details" : "status=200"
+  }, {
+    "name" : "10. Cross-user deck access rejected with 403 Forbidden",
+    "passed" : true,
+    "details" : "status=403"
+  }, {
+    "name" : "11. Cleanup E2E test deck (204 No Content)",
+    "passed" : true,
+    "details" : "status=204"
+  } ]
+}
